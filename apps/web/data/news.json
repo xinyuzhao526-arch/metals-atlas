@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-11-28",
-  "last_checked_at": "2026-11-28T08:55:03.676Z",
+  "updated_at": "2026-12-01",
+  "last_checked_at": "2026-12-01T03:51:27.425Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -20,6 +20,7 @@
     "https://im-mining.com/2026/11/13/minera-los-pelambres-exceeds-its-mining-tyre-recycling-goal-by-240",
     "https://im-mining.com/2026/11/15/bhp-completes-underground-materials-handling-system-at-prominent-hill-expansion",
     "https://im-mining.com/2026/11/17/elysia-bess-copilot-managing-more-mine-gwh-with-less-effort",
+    "https://im-mining.com/2026/11/30/phase-two-of-rosh-pinah-solar-park-reaches-commercial-operation",
     "https://mining.com.au/chinese-nickel-producers-advance-plans-to-cut-indonesian-output",
     "https://www.alphaminresources.com/2026/07/13/alphamin-announces-record-q2-ebitda-guidance-of-us167-million-exploration-update",
     "https://www.alphaminresources.com/2026/10/06/alphamin-announces-cad0-13-per-share-interim-fy2026-dividend-q3-guidance-exploration-update",
@@ -155,6 +156,7 @@
     "https://www.northernminer.com/news/us-copper-booked-for-china-as-tariff-bet-unwinds/1003898084",
     "https://www.northernminer.com/news/vale-buys-ligga-iron-ore-stake-for-190m/1003895046",
     "https://www.northernminer.com/news/westwin-to-build-502m-nickel-refinery-in-mississippi/1003895478",
+    "https://www.northernminer.com/news/white-cliff-posts-first-danvers-copper-resource/1003898399",
     "https://www.northernminer.com/video/sponsored-resource-review-video-iron-bear-pitches-a-44-year-iron-ore-mine/1003897909",
     "https://www.northernminer.com/video/sponsored-resource-review-video-krinor-seeks-newfoundlands-next-big-copper-find/1003897818",
     "https://www.teck.com/news/news-releases/2026/teck-provides-update-on-highland-valley-copper-operations",
@@ -163,6 +165,50 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-528ed6ad484b5075",
+      "metal_id": "metal-cu",
+      "title": "White Cliff posts first Danvers copper resource",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/white-cliff-posts-first-danvers-copper-resource/1003898399",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-11-30",
+      "source_publication_date": "2026-11-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-01",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-01T03:51:27.425Z"
+    },
+    {
+      "id": "news-zn-9cf14029ccd9add0",
+      "metal_id": "metal-zn",
+      "title": "Phase Two of Rosh Pinah solar park reaches commercial operation",
+      "organization": "International Mining",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://im-mining.com/2026/11/30/phase-two-of-rosh-pinah-solar-park-reaches-commercial-operation",
+      "source_listing_url": "https://im-mining.com/feed/",
+      "publication_date": "2026-11-30",
+      "source_publication_date": "2026-11-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-01",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-01T03:51:27.425Z"
+    },
     {
       "id": "news-cu-c1923a46db1091c7",
       "metal_id": "metal-cu",
