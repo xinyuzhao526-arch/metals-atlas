@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_checked_at": "2026-12-04T14:00:10.457Z",
+  "last_checked_at": "2026-12-05T09:03:31.897Z",
   "processed_keys": [
     "al:https://im-mining.com/2026/10/23/rio-tinto-to-boost-weipa-operations-with-kangwinan-bauxite-project-development",
     "al:https://www.hydro.com/en/global/media/news/2026/alunorte-ramps-up-alumina-production",
@@ -111,6 +111,7 @@
     "cu:https://www.northernminer.com/news/troilus-lines-up-455m-fleet-for-gold-copper-mine/1003898600",
     "cu:https://www.northernminer.com/news/us-copper-booked-for-china-as-tariff-bet-unwinds/1003898084",
     "cu:https://www.northernminer.com/news/white-cliff-posts-first-danvers-copper-resource/1003898399",
+    "cu:https://www.northernminer.com/promoted-content/sponsored-london-symposium-video-firefly-eyes-2029-copper-restart-at-green-bay/1003898682",
     "cu:https://www.northernminer.com/video/sponsored-resource-review-video-krinor-seeks-newfoundlands-next-big-copper-find/1003897818",
     "cu:https://www.teck.com/news/news-releases/2026/teck-provides-update-on-highland-valley-copper-operations",
     "cu:https://www.teck.com/news/news-releases/2026/teck-receives-highland-valley-copper-operations-strike-notice",
@@ -230,10 +231,10 @@
         "zn",
         "pb"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Notification of publication BHP 2026 Annual Report",
@@ -250,10 +251,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "2026 US Annual Report (Form 20-F)",
@@ -270,26 +271,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
-    },
-    {
-      "title": "Participation Details for 2024 Full Year Results",
-      "url": "https://www.antofagasta.co.uk/investors/news/2025/participation-details-for-2024-full-year-results",
-      "metal": "cu",
-      "organization": "Antofagasta plc",
-      "source_type": "official_company_news",
-      "source_url": "https://www.antofagasta.co.uk/investors/news/",
-      "from_feed": false,
-      "metals": [
-        "cu"
-      ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "2026 Renison Mineral Resource Update – 29 June 2026",
@@ -302,10 +287,10 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Quarterly Activities Report – 25 July 2025",
@@ -318,10 +303,26 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "Participation Details for 2024 Full Year Results",
+      "url": "https://www.antofagasta.co.uk/investors/news/2025/participation-details-for-2024-full-year-results",
+      "metal": "cu",
+      "organization": "Antofagasta plc",
+      "source_type": "official_company_news",
+      "source_url": "https://www.antofagasta.co.uk/investors/news/",
+      "from_feed": false,
+      "metals": [
+        "cu"
+      ],
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Publication date not disclosed in a supported field; will retry",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "2025 Renison Mineral Resource Update – 29 July 2025",
@@ -334,10 +335,10 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Quarterly Activities Report – 30 April 2026",
@@ -350,10 +351,10 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Operational Update – Renison Bell Bushfire – 20 February 2025",
@@ -366,10 +367,10 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Nova Nickel Operation",
@@ -382,10 +383,10 @@
       "metals": [
         "ni"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Annual Report – 27 March 2025",
@@ -398,10 +399,10 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Quarterly Activities Report – 23 April 2025",
@@ -414,10 +415,26 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "2024 Renison Ore Reserve Update – 31 January 2025",
+      "url": "https://www.metalsx.com.au/wp-content/uploads/2025/01/01_MLX_ASX_Renison-2024-Ore-Reserve-Update_31-January-2025.pdf",
+      "metal": "sn",
+      "organization": "Metals X",
+      "source_type": "official_company_news",
+      "source_url": "https://www.metalsx.com.au/asx-announcements/",
+      "from_feed": false,
+      "metals": [
+        "sn"
+      ],
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Binary document requires a dated listing",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Check out our Q3 2026 financial results 10/29/26",
@@ -433,26 +450,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 32,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 33,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
-    },
-    {
-      "title": "2024 Renison Ore Reserve Update – 31 January 2025",
-      "url": "https://www.metalsx.com.au/wp-content/uploads/2025/01/01_MLX_ASX_Renison-2024-Ore-Reserve-Update_31-January-2025.pdf",
-      "metal": "sn",
-      "organization": "Metals X",
-      "source_type": "official_company_news",
-      "source_url": "https://www.metalsx.com.au/asx-announcements/",
-      "from_feed": false,
-      "metals": [
-        "sn"
-      ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "29 Oct 2026 September 2026 Quarterly Activities Report",
@@ -467,10 +468,10 @@
         "li",
         "ni"
       ],
-      "attempts": 32,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 33,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "2025 Renison Ore Reserve Update – 17 November 2025",
@@ -483,10 +484,10 @@
       "metals": [
         "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Vale's production and sales in 1Q26 4/17/26",
@@ -502,10 +503,26 @@
         "ni",
         "fe"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "Vale and ABB form strategic alliance to accelerate digital transformation in iron ore operations in Brazil 8/11/26",
+      "url": "https://vale.com/en/w/vale-and-abb-form-strategic-alliance-to-accelerate-digital-transformation/-/categories",
+      "metal": "fe",
+      "organization": "Vale",
+      "source_type": "official_company_news",
+      "source_url": "https://vale.com/en/vale-now",
+      "from_feed": false,
+      "metals": [
+        "fe"
+      ],
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Publication date not disclosed in a supported field; will retry",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Vale's Production and Sales report for 2Q26 is now available 7/21/26",
@@ -521,10 +538,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Malaysia Vale and ABB form strategic alliance to accelerate digital transformation in iron ore operations in Brazil 8/11/26",
@@ -537,26 +554,26 @@
       "metals": [
         "fe"
       ],
-      "attempts": 27,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 28,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
-      "title": "Vale and ABB form strategic alliance to accelerate digital transformation in iron ore operations in Brazil 8/11/26",
-      "url": "https://vale.com/en/w/vale-and-abb-form-strategic-alliance-to-accelerate-digital-transformation/-/categories",
-      "metal": "fe",
-      "organization": "Vale",
+      "title": "Annual Report – 25 March 2026",
+      "url": "https://www.metalsx.com.au/wp-content/uploads/2026/03/MLX-Annual-Report-31-December-2025.pdf",
+      "metal": "sn",
+      "organization": "Metals X",
       "source_type": "official_company_news",
-      "source_url": "https://vale.com/en/vale-now",
+      "source_url": "https://www.metalsx.com.au/asx-announcements/",
       "from_feed": false,
       "metals": [
-        "fe"
+        "sn"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Binary document requires a dated listing",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Malaysia 3Q26 Quarterly Results 10/30/26",
@@ -572,26 +589,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 27,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 28,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
-    },
-    {
-      "title": "Annual Report – 25 March 2026",
-      "url": "https://www.metalsx.com.au/wp-content/uploads/2026/03/MLX-Annual-Report-31-December-2025.pdf",
-      "metal": "sn",
-      "organization": "Metals X",
-      "source_type": "official_company_news",
-      "source_url": "https://www.metalsx.com.au/asx-announcements/",
-      "from_feed": false,
-      "metals": [
-        "sn"
-      ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Check out our Q3 2026 financial results",
@@ -607,10 +608,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 32,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 33,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "29 Oct 2026 September 2026 Quarterly Presentation",
@@ -625,10 +626,10 @@
         "li",
         "ni"
       ],
-      "attempts": 32,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 33,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "3Q26 Quarterly Results 10/30/26",
@@ -644,10 +645,26 @@
         "ni",
         "fe"
       ],
-      "attempts": 31,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 32,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "09 Nov 2026 Nova Concludes Mining, Beats Production and Cost Guidance",
+      "url": "https://www.igo.com.au/site/pdf/0c537736-050d-4a55-9756-0b02835f3f8d/Platform/ListPage/Nova-Concludes-Mining-Beats-Production-and-Cost-Guidance.pdf",
+      "metal": "ni",
+      "organization": "IGO Limited",
+      "source_type": "official_company_news",
+      "source_url": "https://www.igo.com.au/site/investor-center/ASX-Announcements",
+      "from_feed": false,
+      "metals": [
+        "ni"
+      ],
+      "attempts": 24,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Binary document requires a dated listing",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "3Q26 Quarterly Results",
@@ -663,26 +680,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 31,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 32,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
-    },
-    {
-      "title": "09 Nov 2026 Nova Concludes Mining, Beats Production and Cost Guidance",
-      "url": "https://www.igo.com.au/site/pdf/0c537736-050d-4a55-9756-0b02835f3f8d/Platform/ListPage/Nova-Concludes-Mining-Beats-Production-and-Cost-Guidance.pdf",
-      "metal": "ni",
-      "organization": "IGO Limited",
-      "source_type": "official_company_news",
-      "source_url": "https://www.igo.com.au/site/investor-center/ASX-Announcements",
-      "from_feed": false,
-      "metals": [
-        "ni"
-      ],
-      "attempts": 23,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "Binary document requires a dated listing",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "3Q26 Quarterly Results 10/30/26",
@@ -698,10 +699,10 @@
         "ni",
         "fe"
       ],
-      "attempts": 31,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 32,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Q3 2026 Financial Results Investor Webcast Wednesday November 4 10:30am EST",
@@ -716,10 +717,10 @@
         "cu",
         "zn"
       ],
-      "attempts": 27,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 28,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Announcements and Notices – Continuing Connected Transaction – Revision of Annual Caps for Continuing Connected Transactions in relation to the CMN Framework Offtake Agreement",
@@ -735,10 +736,10 @@
         "zn",
         "pb"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Circulars – Revision of Annual Caps for Continuing Connected Transactions in Relation to The CMN Framework Offtake Agreement and Notice of Extraordinary General Meeting",
@@ -754,10 +755,10 @@
         "zn",
         "pb"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Documents on Display – Revision of Annual Caps for Continuing Connected Transactions in Relation to the CMN Framework Offtake Agreement",
@@ -773,10 +774,45 @@
         "zn",
         "pb"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "Download Eramet: Turnover down in third quarter 2025",
+      "url": "https://www.eramet.com/wp-content/uploads/2025/10/2025-10-30-Eramet-PR-Q3-2025-EN.pdf",
+      "metal": "ni",
+      "needs_body_metals": true,
+      "organization": "Eramet",
+      "source_type": "official_company_news",
+      "source_url": "https://www.eramet.com/en/news/",
+      "from_feed": false,
+      "metals": [
+        "ni",
+        "li"
+      ],
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Binary document requires a dated listing",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "At annual investor event, Vale details strategy to accelerate copper production and remain competitive in iron ore",
+      "url": "https://vale.com/w/vale-day-2026-copper-iron-ore-strategy/-/categories/64940",
+      "metal": "cu",
+      "organization": "Vale",
+      "source_type": "official_company_news",
+      "source_url": "https://vale.com/en/vale-now",
+      "from_feed": false,
+      "metals": [
+        "cu",
+        "fe"
+      ],
+      "attempts": 5,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Publication date not disclosed in a supported field; will retry",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Announcements and Notices – Third Quarter Production Report for the Three Months Ended 30 September 2026",
@@ -792,61 +828,10 @@
         "zn",
         "pb"
       ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
-    },
-    {
-      "title": "At annual investor event, Vale details strategy to accelerate copper production and remain competitive in iron ore",
-      "url": "https://vale.com/w/vale-day-2026-copper-iron-ore-strategy/-/categories/64940",
-      "metal": "cu",
-      "organization": "Vale",
-      "source_type": "official_company_news",
-      "source_url": "https://vale.com/en/vale-now",
-      "from_feed": false,
-      "metals": [
-        "cu",
-        "fe"
-      ],
-      "attempts": 4,
-      "last_attempt_at": "2026-12-04T14:00:10.457Z",
-      "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T06:00:10.457Z"
-    },
-    {
-      "title": "Download Eramet: Turnover down in third quarter 2025",
-      "url": "https://www.eramet.com/wp-content/uploads/2025/10/2025-10-30-Eramet-PR-Q3-2025-EN.pdf",
-      "metal": "ni",
-      "needs_body_metals": true,
-      "organization": "Eramet",
-      "source_type": "official_company_news",
-      "source_url": "https://www.eramet.com/en/news/",
-      "from_feed": false,
-      "metals": [
-        "ni",
-        "li"
-      ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "fetch failed",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
-    },
-    {
-      "title": "quarterly reports",
-      "url": "https://www.metalsx.com.au/quarterly-reports",
-      "metal": "sn",
-      "organization": "Metals X",
-      "source_type": "official_company_news",
-      "source_url": "https://www.metalsx.com.au/asx-announcements/",
-      "from_feed": false,
-      "metals": [
-        "sn"
-      ],
-      "attempts": 39,
-      "last_attempt_at": "2026-12-04T01:59:25.982Z",
-      "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T01:59:25.982Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Malaysia At annual investor event, Vale details strategy to accelerate copper production and remain competitive in iron ore 12/1/26",
@@ -860,10 +845,10 @@
         "cu",
         "fe"
       ],
-      "attempts": 4,
-      "last_attempt_at": "2026-12-04T14:00:10.457Z",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T06:00:10.457Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "Vale Day: Company Details Copper Expansion, Iron Ore Competitiveness and Efficiency Targets 12/1/26",
@@ -877,10 +862,10 @@
         "cu",
         "fe"
       ],
-      "attempts": 4,
-      "last_attempt_at": "2026-12-04T14:00:10.457Z",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T06:00:10.457Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     },
     {
       "title": "At annual investor event, Vale details strategy to accelerate copper production and remain competitive in iron ore 12/1/26",
@@ -894,10 +879,26 @@
         "cu",
         "fe"
       ],
-      "attempts": 4,
-      "last_attempt_at": "2026-12-04T14:00:10.457Z",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
       "last_error": "Publication date not disclosed in a supported field; will retry",
-      "next_retry_at": "2026-12-05T06:00:10.457Z"
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
+    },
+    {
+      "title": "quarterly reports",
+      "url": "https://www.metalsx.com.au/quarterly-reports",
+      "metal": "sn",
+      "organization": "Metals X",
+      "source_type": "official_company_news",
+      "source_url": "https://www.metalsx.com.au/asx-announcements/",
+      "from_feed": false,
+      "metals": [
+        "sn"
+      ],
+      "attempts": 40,
+      "last_attempt_at": "2026-12-05T09:03:31.897Z",
+      "last_error": "Publication date not disclosed in a supported field; will retry",
+      "next_retry_at": "2026-12-06T09:03:31.897Z"
     }
   ],
   "sources": [
@@ -907,7 +908,7 @@
       "url": "https://www.pls.com/invest/asx-announcements",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -928,8 +929,8 @@
       "url": "https://www.igo.com.au/site/investor-center/ASX-Announcements",
       "status": "ok",
       "candidate_count": 6,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.igo.com.au/site/investor-center/ASX-Announcements",
@@ -943,8 +944,8 @@
       "url": "https://www.mineralresources.com.au/news/",
       "status": "ok",
       "candidate_count": 8,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.mineralresources.com.au/news/",
@@ -958,8 +959,8 @@
       "url": "https://www.investegate.co.uk/company/RIO",
       "status": "ok",
       "candidate_count": 12,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/RIO",
@@ -973,8 +974,8 @@
       "url": "https://vale.com/en/vale-now",
       "status": "ok",
       "candidate_count": 10,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://vale.com/en/vale-now",
@@ -988,8 +989,8 @@
       "url": "https://www.investegate.co.uk/company/GLEN",
       "status": "ok",
       "candidate_count": 16,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/GLEN",
@@ -1003,8 +1004,8 @@
       "url": "https://www.eramet.com/en/news/",
       "status": "ok",
       "candidate_count": 5,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.eramet.com/en/news/",
@@ -1018,8 +1019,8 @@
       "url": "https://www.investegate.co.uk/company/BHP",
       "status": "ok",
       "candidate_count": 21,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/BHP",
@@ -1033,8 +1034,8 @@
       "url": "https://www.hydro.com/en/global/media/news/",
       "status": "ok",
       "candidate_count": 1,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.hydro.com/en/global/media/news/",
@@ -1048,8 +1049,8 @@
       "url": "https://www.investegate.co.uk/company/S32",
       "status": "ok",
       "candidate_count": 4,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/S32",
@@ -1063,8 +1064,8 @@
       "url": "https://www.ivanhoemines.com/",
       "status": "ok",
       "candidate_count": 2,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.ivanhoemines.com/feed/",
@@ -1082,7 +1083,7 @@
       "url": "https://investors.fcx.com/investors/news-releases/",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1098,8 +1099,8 @@
       "url": "https://www.antofagasta.co.uk/investors/news/",
       "status": "ok",
       "candidate_count": 32,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.antofagasta.co.uk/investors/news/",
@@ -1113,8 +1114,8 @@
       "url": "https://www.mmg.com/investors/news-centre/",
       "status": "ok",
       "candidate_count": 6,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.mmg.com/investors/news-centre/",
@@ -1128,8 +1129,8 @@
       "url": "https://www.alphaminresources.com/feed/",
       "status": "ok",
       "candidate_count": 4,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.alphaminresources.com/feed/",
@@ -1143,8 +1144,8 @@
       "url": "https://www.investegate.co.uk/company/ATM",
       "status": "ok",
       "candidate_count": 5,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/ATM",
@@ -1158,8 +1159,8 @@
       "url": "https://www.metalsx.com.au/asx-announcements/",
       "status": "ok",
       "candidate_count": 72,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.metalsx.com.au/asx-announcements/",
@@ -1173,8 +1174,8 @@
       "url": "https://www.angloamerican.com/media/press-releases",
       "status": "ok",
       "candidate_count": 3,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.angloamerican.com/media/press-releases",
@@ -1188,8 +1189,8 @@
       "url": "https://www.angloamericankumba.com/media/press-releases",
       "status": "ok",
       "candidate_count": 3,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.angloamericankumba.com/media/press-releases",
@@ -1203,7 +1204,7 @@
       "url": "https://investors.fortescue.com/en/",
       "status": "empty",
       "candidate_count": 0,
-      "checked_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1218,8 +1219,8 @@
       "url": "https://www.teck.com/news/news-releases/",
       "status": "ok",
       "candidate_count": 20,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.teck.com/news/news-releases/",
@@ -1233,7 +1234,7 @@
       "url": "https://www.mining-technology.com/feed/",
       "status": "empty",
       "candidate_count": 0,
-      "checked_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
       "last_success_at": "2026-12-04T01:59:25.982Z",
       "attempts": [
         {
@@ -1247,9 +1248,9 @@
       "organization": "The Northern Miner",
       "url": "https://www.northernminer.com/feed/",
       "status": "ok",
-      "candidate_count": 2,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "candidate_count": 3,
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.northernminer.com/feed/",
@@ -1263,8 +1264,8 @@
       "url": "https://im-mining.com/feed/",
       "status": "ok",
       "candidate_count": 1,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://im-mining.com/feed/",
@@ -1278,8 +1279,8 @@
       "url": "https://www.internationaltin.org/feed/",
       "status": "ok",
       "candidate_count": 3,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z",
       "attempts": [
         {
           "url": "https://www.internationaltin.org/feed/",
@@ -1293,7 +1294,7 @@
       "url": "https://www.australianmining.com.au/feed/",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1309,7 +1310,7 @@
       "url": "https://www.mining.com/feed/",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-04T14:00:10.457Z",
+      "checked_at": "2026-12-05T09:03:31.897Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1325,18 +1326,18 @@
       "url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
       "status": "ok",
       "candidate_count": 83,
-      "checked_at": "2026-12-04T14:00:10.457Z",
-      "last_success_at": "2026-12-04T14:00:10.457Z"
+      "checked_at": "2026-12-05T09:03:31.897Z",
+      "last_success_at": "2026-12-05T09:03:31.897Z"
     }
   ],
   "last_run": {
     "added": 1,
-    "retained": 205,
-    "detail_fetches": 19,
-    "article_errors": 4,
+    "retained": 206,
+    "detail_fetches": 54,
+    "article_errors": 39,
     "deferred": 0,
     "by_metal": {
-      "cu": 97,
+      "cu": 98,
       "li": 25,
       "ni": 18,
       "al": 13,

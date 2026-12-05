@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04",
-  "last_checked_at": "2026-12-04T14:00:10.457Z",
+  "updated_at": "2026-12-05",
+  "last_checked_at": "2026-12-05T09:03:31.897Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -164,6 +164,7 @@
     "https://www.northernminer.com/news/vale-buys-ligga-iron-ore-stake-for-190m/1003895046",
     "https://www.northernminer.com/news/westwin-to-build-502m-nickel-refinery-in-mississippi/1003895478",
     "https://www.northernminer.com/news/white-cliff-posts-first-danvers-copper-resource/1003898399",
+    "https://www.northernminer.com/promoted-content/sponsored-london-symposium-video-firefly-eyes-2029-copper-restart-at-green-bay/1003898682",
     "https://www.northernminer.com/video/sponsored-resource-review-video-iron-bear-pitches-a-44-year-iron-ore-mine/1003897909",
     "https://www.northernminer.com/video/sponsored-resource-review-video-krinor-seeks-newfoundlands-next-big-copper-find/1003897818",
     "https://www.teck.com/news/news-releases/2026/teck-provides-update-on-highland-valley-copper-operations",
@@ -193,6 +194,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-04T14:00:10.457Z"
+    },
+    {
+      "id": "news-cu-4c5aa30fcac0d8be",
+      "metal_id": "metal-cu",
+      "title": "Sponsored London Symposium video: FireFly eyes 2029 copper restart at Green Bay",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.northernminer.com/promoted-content/sponsored-london-symposium-video-firefly-eyes-2029-copper-restart-at-green-bay/1003898682",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-04",
+      "source_publication_date": "2026-12-04",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-05",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-05T09:03:31.897Z"
     },
     {
       "id": "news-fe-be377df335ad1de3",
