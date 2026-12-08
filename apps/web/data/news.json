@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-06",
-  "last_checked_at": "2026-12-06T08:52:10.227Z",
+  "updated_at": "2026-12-08",
+  "last_checked_at": "2026-12-08T02:58:34.678Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -123,6 +123,7 @@
     "https://www.mining.com/vale-to-resume-operations-at-viga-iron-ore-mine",
     "https://www.mining.com/westwin-elements-traxys-eye-3-9-billion-22-year-nickel-offtake-extension",
     "https://www.mining.com/worker-dies-in-accident-at-codelcos-radomiro-tomic",
+    "https://www.mmg.com/investors/news-centre/announcements-and-notices-revision-of-annual-caps-for-continuing-connected-transaction-in-relation-to-the-citic-copper-concentrate-offtake-agreement",
     "https://www.mmg.com/investors/reports-and-presentations/stable-production-in-third-quarter",
     "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693",
     "https://www.northernminer.com/news/bhp-averts-strike-at-worlds-biggest-copper-mine-2/1003895736",
@@ -174,6 +175,28 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-bbebee3b9504590b",
+      "metal_id": "metal-cu",
+      "title": "Announcements and Notices – Revision of Annual Caps for Continuing Connected Transaction in Relation to the CITIC Copper Concentrate Offtake Agreement",
+      "organization": "MMG Limited",
+      "source_type": "official_company_news",
+      "source_level": "official",
+      "event_tag": "长协包销",
+      "material_url": "https://www.mmg.com/investors/news-centre/announcements-and-notices-revision-of-annual-caps-for-continuing-connected-transaction-in-relation-to-the-citic-copper-concentrate-offtake-agreement",
+      "source_listing_url": "https://www.mmg.com/investors/news-centre/",
+      "publication_date": "2026-12-07",
+      "source_publication_date": "2026-12-07",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-08",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-08T02:58:34.678Z"
+    },
     {
       "id": "news-cu-0e735689a5417bee",
       "metal_id": "metal-cu",
