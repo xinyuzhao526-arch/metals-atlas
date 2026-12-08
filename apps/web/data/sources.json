@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "items": [
     {
       "id": "src-mmg-q2-2026",
@@ -2340,6 +2340,30 @@
       "verification_date": "2026-12-07",
       "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261207/ZH/all.html",
       "locator": "HTML 铜 / 总计：期货（已制成仓单）2120 吨，较上一报告 +100 吨",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-vaultreport-lme-copper-2026-12-07",
+      "tier": "B",
+      "source_type": "media_relay_daily_snapshot",
+      "organization": "The Vault Report（转述 LME 报告）",
+      "title": "LME Copper Warehouse Inventory 2026-12-07",
+      "publication_date": "2026-12-07",
+      "verification_date": "2026-12-08",
+      "url": "https://thevaultreport.com/charts/lme/copper",
+      "locator": "HTML meta description / latest snapshot：total warehouse stocks 340700 metric tonnes；30 日变化 7.6%",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-daily-warrant-2026-12-08",
+      "tier": "A",
+      "source_type": "official_daily_warehouse_warrant_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所仓单日报 2026-12-08",
+      "publication_date": "2026-12-08",
+      "verification_date": "2026-12-08",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261208/ZH/all.html",
+      "locator": "HTML 铜 / 总计：期货（已制成仓单）1872 吨，较上一报告 -248 吨",
       "short_excerpt": null
     }
   ]
