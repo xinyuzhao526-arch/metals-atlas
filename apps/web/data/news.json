@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "updated_at": "2026-12-08",
-  "last_checked_at": "2026-12-08T02:58:34.678Z",
+  "last_checked_at": "2026-12-08T16:43:08.292Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -69,6 +69,7 @@
     "https://www.mineralresources.com.au/news/company-updates/q4-fy26-quarterly-activity-report",
     "https://www.mining-technology.com/analysis/iron-ore-bucks-hormuz-disruption-as-supply-disputes-shift-to-china",
     "https://www.mining-technology.com/analysis/roy-hill-enters-second-decade-of-running-pilbara-ore-mine-from-perth",
+    "https://www.mining-technology.com/news/albemarle-abandons-kemerton-restart-lithium-prices",
     "https://www.mining-technology.com/news/arrow-to-acquire-pannawonica-iron-ore",
     "https://www.mining-technology.com/news/arrow-to-acquire-turee-creek-project",
     "https://www.mining-technology.com/news/bhp-decline-q1-fy27-copper",
@@ -82,6 +83,7 @@
     "https://www.mining-technology.com/news/copper-one-to-acquire-quatum-project",
     "https://www.mining-technology.com/news/cotec-bmr-punitaqui-copper-production",
     "https://www.mining-technology.com/news/cotec-copper-intelligence-agreement-drc-tailings",
+    "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria",
     "https://www.mining-technology.com/news/elevra-supply-spodumene-lg-energy",
     "https://www.mining-technology.com/news/empower-lithium-offtake-deal-glencore",
     "https://www.mining-technology.com/news/fortescue-copper-cleaned-arsenic-removal",
@@ -95,6 +97,7 @@
     "https://www.mining-technology.com/news/mitsubishi-approval-copper-world-arizona",
     "https://www.mining-technology.com/news/nth-cycle-1bn-recycled-minerals-supply-glencore",
     "https://www.mining-technology.com/news/perseverance-metals-100-stake-voyageur-project",
+    "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims",
     "https://www.mining-technology.com/news/questcorp-acquire-final-49-north-island",
     "https://www.mining-technology.com/news/rio-tinto-argentine-lithium-operations",
     "https://www.mining-technology.com/news/rio-tinto-to-restart-tiwai-point-line-4",
@@ -175,6 +178,72 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-li-1c20da4f0fd86b61",
+      "metal_id": "metal-li",
+      "title": "Albemarle abandons Kemerton restart amid weak lithium prices",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining-technology.com/news/albemarle-abandons-kemerton-restart-lithium-prices",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-08",
+      "source_publication_date": "2026-12-08",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-08",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-08T16:43:08.292Z"
+    },
+    {
+      "id": "news-cu-43bfb57574fb2c31",
+      "metal_id": "metal-cu",
+      "title": "Phoenix Metals agrees to acquire Grizzly Discoveries land claims in BC",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "并购股权",
+      "material_url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-08",
+      "source_publication_date": "2026-12-08",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-08",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-08T16:43:08.292Z"
+    },
+    {
+      "id": "news-cu-10f0267be51d85ff",
+      "metal_id": "metal-cu",
+      "title": "Eldorado Gold begins shipments of Skouries concentrate to Bulgaria",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-08",
+      "source_publication_date": "2026-12-08",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-08",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-08T16:43:08.292Z"
+    },
     {
       "id": "news-cu-bbebee3b9504590b",
       "metal_id": "metal-cu",
@@ -4180,28 +4249,6 @@
       "discovered_at": "2026-10-21T06:31:16.988Z"
     },
     {
-      "id": "news-cu-63a54e5651aedd00",
-      "metal_id": "metal-cu",
-      "title": "Second quarter production results",
-      "organization": "Rio Tinto",
-      "source_type": "company_regulatory_announcement",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.investegate.co.uk/announcement/rns/rio-tinto--rio/second-quarter-production-results/9668973",
-      "source_listing_url": "https://www.investegate.co.uk/company/RIO",
-      "publication_date": "2026-07-15",
-      "source_publication_date": "2026-07-15",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
       "id": "news-li-63a54e5651aedd00",
       "metal_id": "metal-li",
       "title": "Second quarter production results",
@@ -4279,28 +4326,6 @@
       "source_listing_url": "https://www.alphaminresources.com/feed/",
       "publication_date": "2026-07-13",
       "source_publication_date": "2026-07-13",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
-      "id": "news-cu-319d326d91f3914b",
-      "metal_id": "metal-cu",
-      "title": "First Quarter 2026 Production Report",
-      "organization": "Glencore",
-      "source_type": "company_regulatory_announcement",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.investegate.co.uk/announcement/rns/glencore--glen/first-quarter-2026-production-report/9545193",
-      "source_listing_url": "https://www.investegate.co.uk/company/GLEN",
-      "publication_date": "2026-04-30",
-      "source_publication_date": "2026-04-30",
       "effective_date": null,
       "effective_date_missing_reason": {
         "code": "event_date_not_extracted",
