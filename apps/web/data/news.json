@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-08",
-  "last_checked_at": "2026-12-08T16:43:08.292Z",
+  "updated_at": "2026-12-09",
+  "last_checked_at": "2026-12-09T12:46:25.546Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -104,6 +104,7 @@
     "https://www.mining-technology.com/news/talisman-acquires-licences-tirzzit-project",
     "https://www.mining-technology.com/news/trafigura-energyx-10-year-lithium-contract",
     "https://www.mining.com/acg-closes-220-million-acquisition-of-blue-moon-norway",
+    "https://www.mining.com/albemarle-pulls-plug-on-kemerton-lithium-refinery-restart",
     "https://www.mining.com/antofagastas-centinela-strike-adds-copper-supply-risk",
     "https://www.mining.com/chile-reinstates-key-permit-for-3-5b-collahuasi-expansion",
     "https://www.mining.com/codelco-halts-andina-mine-as-tailings-spill-threaten-river",
@@ -243,6 +244,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-08T16:43:08.292Z"
+    },
+    {
+      "id": "news-li-ae1839d3983804a3",
+      "metal_id": "metal-li",
+      "title": "Albemarle pulls plug on Kemerton lithium refinery restart",
+      "organization": "mining.com",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining.com/albemarle-pulls-plug-on-kemerton-lithium-refinery-restart",
+      "source_listing_url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
+      "publication_date": "2026-12-08",
+      "source_publication_date": "2026-12-08",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-09",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-09T12:46:25.546Z"
     },
     {
       "id": "news-cu-bbebee3b9504590b",
