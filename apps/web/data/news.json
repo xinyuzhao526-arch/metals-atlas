@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09",
-  "last_checked_at": "2026-12-09T12:46:25.546Z",
+  "updated_at": "2026-12-11",
+  "last_checked_at": "2026-12-11T16:24:31.015Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -101,6 +101,7 @@
     "https://www.mining-technology.com/news/questcorp-acquire-final-49-north-island",
     "https://www.mining-technology.com/news/rio-tinto-argentine-lithium-operations",
     "https://www.mining-technology.com/news/rio-tinto-to-restart-tiwai-point-line-4",
+    "https://www.mining-technology.com/news/solara-agrees-acquisition-moonlit-resources",
     "https://www.mining-technology.com/news/talisman-acquires-licences-tirzzit-project",
     "https://www.mining-technology.com/news/trafigura-energyx-10-year-lithium-contract",
     "https://www.mining.com/acg-closes-220-million-acquisition-of-blue-moon-norway",
@@ -120,6 +121,7 @@
     "https://www.mining.com/fatal-accident-reported-at-bhps-escondida-mine",
     "https://www.mining.com/first-quantums-kansanshi-expansion-beats-design-capacity",
     "https://www.mining.com/glencore-clears-key-hurdle-for-peru-copper-expansion",
+    "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1",
     "https://www.mining.com/nyrstar-to-halt-production-at-dutch-zinc-smelter",
     "https://www.mining.com/sibanye-cuts-us-output-forecast-after-five-week-strike",
     "https://www.mining.com/southern-copper-weighs-680m-cuajone-mine-expansion",
@@ -179,6 +181,50 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-li-7cb2b61d8b25d163",
+      "metal_id": "metal-li",
+      "title": "Solara agrees acquisition of Moonlit Resources",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.mining-technology.com/news/solara-agrees-acquisition-moonlit-resources",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-11",
+      "source_publication_date": "2026-12-11",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-11",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-11T16:24:31.015Z"
+    },
+    {
+      "id": "news-ni-62ffdf6c0cd550d2",
+      "metal_id": "metal-ni",
+      "title": "Glencore sells New Caledonia nickel stake for just $1",
+      "organization": "mining.com",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1",
+      "source_listing_url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
+      "publication_date": "2026-12-11",
+      "source_publication_date": "2026-12-11",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-11",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-11T16:24:31.015Z"
+    },
     {
       "id": "news-li-1c20da4f0fd86b61",
       "metal_id": "metal-li",
