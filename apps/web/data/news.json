@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11",
-  "last_checked_at": "2026-12-11T16:24:31.015Z",
+  "updated_at": "2026-12-12",
+  "last_checked_at": "2026-12-12T15:36:06.992Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -98,6 +98,7 @@
     "https://www.mining-technology.com/news/nth-cycle-1bn-recycled-minerals-supply-glencore",
     "https://www.mining-technology.com/news/perseverance-metals-100-stake-voyageur-project",
     "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims",
+    "https://www.mining-technology.com/news/posco-30-stake-minres-lithium-venture",
     "https://www.mining-technology.com/news/questcorp-acquire-final-49-north-island",
     "https://www.mining-technology.com/news/rio-tinto-argentine-lithium-operations",
     "https://www.mining-technology.com/news/rio-tinto-to-restart-tiwai-point-line-4",
@@ -224,6 +225,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-11T16:24:31.015Z"
+    },
+    {
+      "id": "news-li-0f2075db55163b22",
+      "metal_id": "metal-li",
+      "title": "POSCO acquires 30% stake in MinRes lithium venture",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "并购股权",
+      "material_url": "https://www.mining-technology.com/news/posco-30-stake-minres-lithium-venture",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-11",
+      "source_publication_date": "2026-12-11",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-12",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-12T15:36:06.992Z"
     },
     {
       "id": "news-li-1c20da4f0fd86b61",
