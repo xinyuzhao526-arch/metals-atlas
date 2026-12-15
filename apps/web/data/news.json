@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-12",
-  "last_checked_at": "2026-12-12T15:36:06.992Z",
+  "updated_at": "2026-12-15",
+  "last_checked_at": "2026-12-15T20:19:56.141Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -31,7 +31,6 @@
     "https://www.angloamericankumba.com/media/press-releases/2026/28-07-2026",
     "https://www.antofagasta.co.uk/investors/news/2026/2026-half-year-results",
     "https://www.antofagasta.co.uk/investors/news/2026/los-pelambres-operational-update",
-    "https://www.antofagasta.co.uk/investors/news/2026/q2-2026-production-report",
     "https://www.antofagasta.co.uk/investors/news/2026/q3-2026-production-report",
     "https://www.australianmining.com.au/29metals-advances-capricorn-copper-restart-plans",
     "https://www.australianmining.com.au/aic-mines-moves-to-acquire-mt-cuthbert",
@@ -112,6 +111,7 @@
     "https://www.mining.com/codelco-halts-andina-mine-as-tailings-spill-threaten-river",
     "https://www.mining.com/codelco-relocates-74-of-workers-as-andes-norte-remains-halted",
     "https://www.mining.com/copper-holds-above-14400-as-chile-strike-risk-grows",
+    "https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low",
     "https://www.mining.com/copper-price-craters-as-ai-tariff-trades-unwind-and-asia-copper-week-hears-of-recessionary-like-demand",
     "https://www.mining.com/copper-price-falls-for-third-day-as-us-inflation-shock-easing-chile-strike-risk-spur-selloff",
     "https://www.mining.com/copper-price-forecasts-lifted-for-2026-but-tariff-collapse-still-on-the-table",
@@ -142,6 +142,7 @@
     "https://www.northernminer.com/news/capstone-sells-mexican-mine-to-luca-for-up-to-385m/1003894997",
     "https://www.northernminer.com/news/chile-copper-output-nears-23-year-low/1003897900",
     "https://www.northernminer.com/news/chile-restores-permit-for-3-5b-collahuasi-expansion/1003898633",
+    "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436",
     "https://www.northernminer.com/news/cleantech-lithium-expands-foothold-in-argentina/1003895600",
     "https://www.northernminer.com/news/codelco-copper-mine-blockade-adds-to-supply-concerns/1003896154",
     "https://www.northernminer.com/news/codelco-faces-dust-charges-at-chilean-mine/1003898058",
@@ -182,6 +183,50 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-474997efb23ae61b",
+      "metal_id": "metal-cu",
+      "title": "China smelters propose 10% copper output cuts",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "产量与指引",
+      "material_url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-14",
+      "source_publication_date": "2026-12-14",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-15",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-15T20:19:56.141Z"
+    },
+    {
+      "id": "news-cu-63229185b4abbba3",
+      "metal_id": "metal-cu",
+      "title": "Copper miners on course for worst quarter since 2022 as price touches year low",
+      "organization": "mining.com",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low",
+      "source_listing_url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
+      "publication_date": "2026-12-14",
+      "source_publication_date": "2026-12-14",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-15",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-15T20:19:56.141Z"
+    },
     {
       "id": "news-li-7cb2b61d8b25d163",
       "metal_id": "metal-li",
@@ -4209,28 +4254,6 @@
       "discovered_at": "2026-10-21T06:31:16.988Z"
     },
     {
-      "id": "news-cu-a525d1260c92d22f",
-      "metal_id": "metal-cu",
-      "title": "Quarterly Report: June 2026",
-      "organization": "South32",
-      "source_type": "company_regulatory_announcement",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/quarterly-report-june-2026-/9675778",
-      "source_listing_url": "https://www.investegate.co.uk/company/S32",
-      "publication_date": "2026-07-20",
-      "source_publication_date": "2026-07-20",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
       "id": "news-al-a525d1260c92d22f",
       "metal_id": "metal-al",
       "title": "Quarterly Report: June 2026",
@@ -4308,28 +4331,6 @@
       "source_listing_url": "https://www.investegate.co.uk/company/BHP",
       "publication_date": "2026-07-16",
       "source_publication_date": "2026-07-16",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
-      "id": "news-cu-3282b46c9231f990",
-      "metal_id": "metal-cu",
-      "title": "Q2 2026 Production Report",
-      "organization": "Antofagasta plc",
-      "source_type": "official_company_news",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.antofagasta.co.uk/investors/news/2026/q2-2026-production-report",
-      "source_listing_url": "https://www.antofagasta.co.uk/investors/news/",
-      "publication_date": "2026-07-15",
-      "source_publication_date": "2026-07-15",
       "effective_date": null,
       "effective_date_missing_reason": {
         "code": "event_date_not_extracted",
