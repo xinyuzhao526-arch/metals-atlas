@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-15",
-  "last_checked_at": "2026-12-15T20:19:56.141Z",
+  "updated_at": "2026-12-16",
+  "last_checked_at": "2026-12-16T21:44:13.251Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -149,6 +149,7 @@
     "https://www.northernminer.com/news/codelco-faces-production-scandal-tailings-probe/1003897486",
     "https://www.northernminer.com/news/codelco-needs-partners-to-halt-copper-decline-chair/1003897573",
     "https://www.northernminer.com/news/codelco-pucobre-win-permit-for-870m-copper-project/1003897549",
+    "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551",
     "https://www.northernminer.com/news/copper-hungry-us-buyers-circle-ivanhoe-electric-mine/1003895861",
     "https://www.northernminer.com/news/copper-price-gains-as-chile-strike-threatens-output/1003895558",
     "https://www.northernminer.com/news/ero-copper-halts-brazil-mine-after-water-overflows/1003898359",
@@ -174,6 +175,7 @@
     "https://www.northernminer.com/news/vale-buys-ligga-iron-ore-stake-for-190m/1003895046",
     "https://www.northernminer.com/news/westwin-to-build-502m-nickel-refinery-in-mississippi/1003895478",
     "https://www.northernminer.com/news/white-cliff-posts-first-danvers-copper-resource/1003898399",
+    "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559",
     "https://www.northernminer.com/promoted-content/sponsored-london-symposium-video-firefly-eyes-2029-copper-restart-at-green-bay/1003898682",
     "https://www.northernminer.com/video/sponsored-resource-review-video-iron-bear-pitches-a-44-year-iron-ore-mine/1003897909",
     "https://www.northernminer.com/video/sponsored-resource-review-video-krinor-seeks-newfoundlands-next-big-copper-find/1003897818",
@@ -183,6 +185,50 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-0ca84a55b8093017",
+      "metal_id": "metal-cu",
+      "title": "Congo customs orders export hold on 45 miners",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-16",
+      "source_publication_date": "2026-12-16",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-16",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-16T21:44:13.251Z"
+    },
+    {
+      "id": "news-li-66ea2cd0aa9690e3",
+      "metal_id": "metal-li",
+      "title": "Zimbabwe weighs delay to lithium export ban",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-16",
+      "source_publication_date": "2026-12-16",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-16",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-16T21:44:13.251Z"
+    },
     {
       "id": "news-cu-474997efb23ae61b",
       "metal_id": "metal-cu",
@@ -4199,28 +4245,6 @@
       "source_listing_url": "https://www.angloamericankumba.com/media/press-releases",
       "publication_date": "2026-07-23",
       "source_publication_date": "2026-07-23",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
-      "id": "news-cu-b4cdb2063ae5f3f9",
-      "metal_id": "metal-cu",
-      "title": "Teck Reports Unaudited Second Quarter Results for 2026",
-      "organization": "Teck Resources",
-      "source_type": "official_company_news",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-second-quarter-results-for-2026",
-      "source_listing_url": "https://www.teck.com/news/news-releases/",
-      "publication_date": "2026-07-22",
-      "source_publication_date": "2026-07-22",
       "effective_date": null,
       "effective_date_missing_reason": {
         "code": "event_date_not_extracted",
