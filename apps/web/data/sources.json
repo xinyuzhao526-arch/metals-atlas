@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
     {
       "id": "src-mmg-q2-2026",
@@ -2496,6 +2496,18 @@
       "verification_date": "2026-12-15",
       "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261211/ZH/all.html",
       "locator": "HTML 铜 / 总计：上周库存 30003 吨，本周库存 40060 吨；本周期货仓单 11280 吨",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-vaultreport-lme-copper-2026-12-15",
+      "tier": "B",
+      "source_type": "media_relay_daily_snapshot",
+      "organization": "The Vault Report（转述 LME 报告）",
+      "title": "LME Copper Warehouse Inventory 2026-12-15",
+      "publication_date": "2026-12-15",
+      "verification_date": "2026-12-16",
+      "url": "https://thevaultreport.com/charts/lme/copper",
+      "locator": "HTML meta description / latest snapshot：total warehouse stocks 338300 metric tonnes；30 日变化 2.8%",
       "short_excerpt": null
     }
   ]
