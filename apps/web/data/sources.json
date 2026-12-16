@@ -2509,6 +2509,30 @@
       "url": "https://thevaultreport.com/charts/lme/copper",
       "locator": "HTML meta description / latest snapshot：total warehouse stocks 338300 metric tonnes；30 日变化 2.8%",
       "short_excerpt": null
+    },
+    {
+      "id": "src-meiyuanhuanliu-comex-copper-2026-12-14",
+      "tier": "B",
+      "source_type": "secondary_warehouse_report_republication",
+      "organization": "美元环流（转录 CME Copper Stocks 报告）",
+      "title": "COMEX 铜仓库库存 2026-12-14",
+      "publication_date": "2026-12-14",
+      "verification_date": "2026-12-16",
+      "url": "https://www.meiyuanhuanliu.com/copper_stocks/",
+      "locator": "HTML 2026-12-14 行；registered 458166、eligible 361845、total 820011 short tons。官方报告入口：https://www.cmegroup.com/delivery_reports/Copper_Stocks.xls",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-daily-warrant-2026-12-16",
+      "tier": "A",
+      "source_type": "official_daily_warehouse_warrant_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所仓单日报 2026-12-16",
+      "publication_date": "2026-12-16",
+      "verification_date": "2026-12-16",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html",
+      "locator": "HTML 铜 / 总计：期货（已制成仓单）30056 吨，较上一报告 -3202 吨",
+      "short_excerpt": null
     }
   ]
 }

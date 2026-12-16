@@ -20670,9 +20670,9 @@
     },
     {
       "id": "SHFE",
-      "ok": true,
-      "checked_at": "2026-12-16",
-      "detail": "公开报告读取成功"
+      "ok": false,
+      "checked_at": "2026-12-17",
+      "detail": "fetch failed"
     }
   ],
   "history": {
