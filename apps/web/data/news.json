@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "updated_at": "2026-12-17",
-  "last_checked_at": "2026-12-17T07:18:19.771Z",
+  "last_checked_at": "2026-12-17T15:48:40.801Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -30,7 +30,6 @@
     "https://www.angloamericankumba.com/media/press-releases/2026/23-07-2026",
     "https://www.angloamericankumba.com/media/press-releases/2026/28-07-2026",
     "https://www.antofagasta.co.uk/investors/news/2026/2026-half-year-results",
-    "https://www.antofagasta.co.uk/investors/news/2026/los-pelambres-operational-update",
     "https://www.antofagasta.co.uk/investors/news/2026/q3-2026-production-report",
     "https://www.australianmining.com.au/29metals-advances-capricorn-copper-restart-plans",
     "https://www.australianmining.com.au/aic-mines-moves-to-acquire-mt-cuthbert",
@@ -81,6 +80,7 @@
     "https://www.mining-technology.com/news/codelco-partially-halts-el-teniente-mine",
     "https://www.mining-technology.com/news/colibri-acquire-sonora-copper-molybdenum-projects",
     "https://www.mining-technology.com/news/copper-one-to-acquire-quatum-project",
+    "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project",
     "https://www.mining-technology.com/news/cotec-bmr-punitaqui-copper-production",
     "https://www.mining-technology.com/news/cotec-copper-intelligence-agreement-drc-tailings",
     "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria",
@@ -208,6 +208,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-17T07:18:19.771Z"
+    },
+    {
+      "id": "news-cu-c78a1ec8de693af5",
+      "metal_id": "metal-cu",
+      "title": "Copper Quest expands Alpine Gold Project with mine acquisition",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "扩产投产",
+      "material_url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-17",
+      "source_publication_date": "2026-12-17",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-17",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-17T15:48:40.801Z"
     },
     {
       "id": "news-cu-0ca84a55b8093017",
@@ -4247,28 +4269,6 @@
       "source_listing_url": "https://www.angloamericankumba.com/media/press-releases",
       "publication_date": "2026-07-28",
       "source_publication_date": "2026-07-28",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
-      "id": "news-cu-decc9758c8c55716",
-      "metal_id": "metal-cu",
-      "title": "Los Pelambres Operational Update",
-      "organization": "Antofagasta plc",
-      "source_type": "official_company_news",
-      "source_level": "official",
-      "event_tag": "政策与供给",
-      "material_url": "https://www.antofagasta.co.uk/investors/news/2026/los-pelambres-operational-update",
-      "source_listing_url": "https://www.antofagasta.co.uk/investors/news/",
-      "publication_date": "2026-07-24",
-      "source_publication_date": "2026-07-24",
       "effective_date": null,
       "effective_date_missing_reason": {
         "code": "event_date_not_extracted",
