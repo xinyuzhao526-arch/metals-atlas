@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
     {
       "id": "src-mmg-q2-2026",
@@ -2568,6 +2568,54 @@
       "verification_date": "2026-12-17",
       "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261217/ZH/all.html",
       "locator": "HTML 铜 / 总计：期货（已制成仓单）22771 吨，较上一报告 -7285 吨",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-vaultreport-lme-copper-2026-12-17",
+      "tier": "B",
+      "source_type": "media_relay_daily_snapshot",
+      "organization": "The Vault Report（转述 LME 报告）",
+      "title": "LME Copper Warehouse Inventory 2026-12-17",
+      "publication_date": "2026-12-17",
+      "verification_date": "2026-12-18",
+      "url": "https://thevaultreport.com/charts/lme/copper",
+      "locator": "HTML meta description / latest snapshot：total warehouse stocks 341000 metric tonnes；30 日变化 4.1%",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-meiyuanhuanliu-comex-copper-2026-12-16",
+      "tier": "B",
+      "source_type": "secondary_warehouse_report_republication",
+      "organization": "美元环流（转录 CME Copper Stocks 报告）",
+      "title": "COMEX 铜仓库库存 2026-12-16",
+      "publication_date": "2026-12-16",
+      "verification_date": "2026-12-18",
+      "url": "https://www.meiyuanhuanliu.com/copper_stocks/",
+      "locator": "HTML 2026-12-16 行；registered 458103、eligible 358532、total 816635 short tons。官方报告入口：https://www.cmegroup.com/delivery_reports/Copper_Stocks.xls",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-daily-warrant-2026-12-18",
+      "tier": "A",
+      "source_type": "official_daily_warehouse_warrant_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所仓单日报 2026-12-18",
+      "publication_date": "2026-12-18",
+      "verification_date": "2026-12-18",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261218/ZH/all.html",
+      "locator": "HTML 铜 / 总计：期货（已制成仓单）13406 吨，较上一报告 -9365 吨",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-weekly-inventory-2026-12-18",
+      "tier": "A",
+      "source_type": "official_weekly_inventory_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所库存周报 2026-12-18",
+      "publication_date": "2026-12-18",
+      "verification_date": "2026-12-18",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261218/ZH/all.html",
+      "locator": "HTML 铜 / 总计：上周库存 40060 吨，本周库存 39506 吨；本周期货仓单 13406 吨",
       "short_excerpt": null
     }
   ]
