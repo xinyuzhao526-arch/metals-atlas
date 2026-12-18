@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "updated_at": "2026-12-18",
-  "last_checked_at": "2026-12-18T06:35:24.267Z",
+  "last_checked_at": "2026-12-18T15:45:46.299Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -96,6 +96,7 @@
     "https://www.mining-technology.com/news/hindustan-zinc-8-5bn-expansion-double-metal",
     "https://www.mining-technology.com/news/iea-copper-mineral-supply-shortages",
     "https://www.mining-technology.com/news/kavango-completes-commissioning-hillside-plant",
+    "https://www.mining-technology.com/news/libertystream-mercuria-sign-lithium-offtake-agreement",
     "https://www.mining-technology.com/news/mitsubishi-approval-copper-world-arizona",
     "https://www.mining-technology.com/news/nth-cycle-1bn-recycled-minerals-supply-glencore",
     "https://www.mining-technology.com/news/perseverance-metals-100-stake-voyageur-project",
@@ -191,6 +192,28 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-li-05005c0a2f53be93",
+      "metal_id": "metal-li",
+      "title": "LibertyStream, Mercuria sign US lithium offtake agreement",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "长协包销",
+      "material_url": "https://www.mining-technology.com/news/libertystream-mercuria-sign-lithium-offtake-agreement",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-18",
+      "source_publication_date": "2026-12-18",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-18",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-18T15:45:46.299Z"
+    },
     {
       "id": "news-al-663a8ed8d6e81144",
       "metal_id": "metal-al",
