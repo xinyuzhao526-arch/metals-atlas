@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18",
-  "last_checked_at": "2026-12-18T15:45:46.299Z",
+  "updated_at": "2026-12-21",
+  "last_checked_at": "2026-12-21T18:56:54.778Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -30,7 +30,6 @@
     "https://www.angloamericankumba.com/media/press-releases/2026/20-10-2026",
     "https://www.angloamericankumba.com/media/press-releases/2026/23-07-2026",
     "https://www.angloamericankumba.com/media/press-releases/2026/28-07-2026",
-    "https://www.antofagasta.co.uk/investors/news/2026/2026-half-year-results",
     "https://www.antofagasta.co.uk/investors/news/2026/q3-2026-production-report",
     "https://www.australianmining.com.au/29metals-advances-capricorn-copper-restart-plans",
     "https://www.australianmining.com.au/aic-mines-moves-to-acquire-mt-cuthbert",
@@ -71,6 +70,7 @@
     "https://www.mining-technology.com/analysis/iron-ore-bucks-hormuz-disruption-as-supply-disputes-shift-to-china",
     "https://www.mining-technology.com/analysis/roy-hill-enters-second-decade-of-running-pilbara-ore-mine-from-perth",
     "https://www.mining-technology.com/news/albemarle-abandons-kemerton-restart-lithium-prices",
+    "https://www.mining-technology.com/news/anglo-american-halts-operations-los-bronces-10-days",
     "https://www.mining-technology.com/news/arrow-to-acquire-pannawonica-iron-ore",
     "https://www.mining-technology.com/news/arrow-to-acquire-turee-creek-project",
     "https://www.mining-technology.com/news/bhp-decline-q1-fy27-copper",
@@ -139,6 +139,7 @@
     "https://www.mining.com/worker-dies-in-accident-at-codelcos-radomiro-tomic",
     "https://www.mmg.com/investors/news-centre/announcements-and-notices-revision-of-annual-caps-for-continuing-connected-transaction-in-relation-to-the-citic-copper-concentrate-offtake-agreement",
     "https://www.mmg.com/investors/reports-and-presentations/stable-production-in-third-quarter",
+    "https://www.northernminer.com/global-mining-symposium/sponsored-london-symposium-video-li-ft-weighs-processing-adina-lithium-at-quebecs-renard-mine/1003903746",
     "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693",
     "https://www.northernminer.com/news/bhp-averts-strike-at-worlds-biggest-copper-mine-2/1003895736",
     "https://www.northernminer.com/news/bhps-escondida-restart-eases-tight-copper-supply-woes/1003895172",
@@ -159,6 +160,7 @@
     "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551",
     "https://www.northernminer.com/news/copper-hungry-us-buyers-circle-ivanhoe-electric-mine/1003895861",
     "https://www.northernminer.com/news/copper-price-gains-as-chile-strike-threatens-output/1003895558",
+    "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718",
     "https://www.northernminer.com/news/ero-copper-halts-brazil-mine-after-water-overflows/1003898359",
     "https://www.northernminer.com/news/eu-fast-tracks-kghms-3-46b-polish-copper-projects/1003895652",
     "https://www.northernminer.com/news/freeport-approves-4-5b-bagdad-copper-expansion/1003897395",
@@ -192,6 +194,72 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-fa9c9c7d054ccb3f",
+      "metal_id": "metal-cu",
+      "title": "Anglo American halts operations at Chile’s Los Bronces for 10 days",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining-technology.com/news/anglo-american-halts-operations-los-bronces-10-days",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-21",
+      "source_publication_date": "2026-12-21",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-21",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-21T18:56:54.778Z"
+    },
+    {
+      "id": "news-cu-4d0621b1e174c093",
+      "metal_id": "metal-cu",
+      "title": "Ero Copper faces extended Brazil mine shutdown",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-21",
+      "source_publication_date": "2026-12-21",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-21",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-21T18:56:54.778Z"
+    },
+    {
+      "id": "news-li-f154d90e2810e5b4",
+      "metal_id": "metal-li",
+      "title": "Sponsored London Symposium video: Li-FT weighs processing Adina lithium at Quebec’s Renard mine",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/global-mining-symposium/sponsored-london-symposium-video-li-ft-weighs-processing-adina-lithium-at-quebecs-renard-mine/1003903746",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-21",
+      "source_publication_date": "2026-12-21",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-21",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-21T18:56:54.778Z"
+    },
     {
       "id": "news-li-05005c0a2f53be93",
       "metal_id": "metal-li",
@@ -4141,28 +4209,6 @@
       "discovered_at": "2026-10-08T07:12:03.733Z"
     },
     {
-      "id": "news-cu-2b4e24f3ad289e59",
-      "metal_id": "metal-cu",
-      "title": "2026 Half Year Results",
-      "organization": "Antofagasta plc",
-      "source_type": "official_company_news",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.antofagasta.co.uk/investors/news/2026/2026-half-year-results",
-      "source_listing_url": "https://www.antofagasta.co.uk/investors/news/",
-      "publication_date": "2026-08-13",
-      "source_publication_date": "2026-08-13",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
       "id": "news-al-005a749fd8dc0f0b",
       "metal_id": "metal-al",
       "title": "Alunorte reduces alumina production on natural gas supply disruptions",
@@ -4173,28 +4219,6 @@
       "effective_date": "2026-08-11",
       "verification_date": "2026-10-08",
       "discovered_at": "2026-10-08T07:12:04.166Z"
-    },
-    {
-      "id": "news-cu-1860e36400c25acc",
-      "metal_id": "metal-cu",
-      "title": "Half-Year Production Report 2026",
-      "organization": "Glencore",
-      "source_type": "company_regulatory_announcement",
-      "source_level": "official",
-      "event_tag": "产量与指引",
-      "material_url": "https://www.investegate.co.uk/announcement/rns/glencore--glen/half-year-production-report-2026/9692297",
-      "source_listing_url": "https://www.investegate.co.uk/company/GLEN",
-      "publication_date": "2026-07-29",
-      "source_publication_date": "2026-07-29",
-      "effective_date": null,
-      "effective_date_missing_reason": {
-        "code": "event_date_not_extracted",
-        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
-      },
-      "verification_date": "2026-10-21",
-      "verification_method": "automated_metadata_check",
-      "review_status": "pending",
-      "discovered_at": "2026-10-21T06:31:16.988Z"
     },
     {
       "id": "news-ni-1860e36400c25acc",
