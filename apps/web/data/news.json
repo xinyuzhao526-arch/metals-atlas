@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-22",
-  "last_checked_at": "2026-12-22T16:45:19.688Z",
+  "updated_at": "2026-12-23",
+  "last_checked_at": "2026-12-23T07:15:40.394Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -114,6 +114,7 @@
     "https://www.mining.com/chile-reinstates-key-permit-for-3-5b-collahuasi-expansion",
     "https://www.mining.com/codelco-halts-andina-mine-as-tailings-spill-threaten-river",
     "https://www.mining.com/codelco-relocates-74-of-workers-as-andes-norte-remains-halted",
+    "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments",
     "https://www.mining.com/copper-holds-above-14400-as-chile-strike-risk-grows",
     "https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low",
     "https://www.mining.com/copper-price-craters-as-ai-tariff-trades-unwind-and-asia-copper-week-hears-of-recessionary-like-demand",
@@ -215,6 +216,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-22T16:45:19.688Z"
+    },
+    {
+      "id": "news-cu-f9db3b97ae13fba7",
+      "metal_id": "metal-cu",
+      "title": "Congo clears eight miners to resume copper shipments",
+      "organization": "mining.com",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments",
+      "source_listing_url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
+      "publication_date": "2026-12-22",
+      "source_publication_date": "2026-12-22",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-23",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-23T07:15:40.394Z"
     },
     {
       "id": "news-cu-fa9c9c7d054ccb3f",
@@ -4115,20 +4138,6 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-10-21T06:31:16.988Z"
-    },
-    {
-      "id": "news-cu-d596c39c3d4b44a9",
-      "metal_id": "metal-cu",
-      "title": "Capstone sells Mexican mine to Luca for up to $385M",
-      "organization": "northernminer",
-      "source_type": "public_industry_media",
-      "source_level": "media",
-      "event_tag": "并购/股权",
-      "material_url": "https://www.northernminer.com/news/capstone-sells-mexican-mine-to-luca-for-up-to-385m/1003894997",
-      "publication_date": "2026-09-21",
-      "effective_date": "2026-09-21",
-      "verification_date": "2026-10-08",
-      "discovered_at": "2026-10-08T06:57:07.477Z"
     },
     {
       "id": "news-pb-64cb528a12de2d5c",
