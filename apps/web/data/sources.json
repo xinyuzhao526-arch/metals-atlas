@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "items": [
     {
       "id": "src-mmg-q2-2026",
@@ -2724,6 +2724,42 @@
       "verification_date": "2026-12-23",
       "url": "https://www.meiyuanhuanliu.com/copper_stocks/",
       "locator": "HTML 2026-12-21 行；registered 458867、eligible 351882、total 810749 short tons。官方报告入口：https://www.cmegroup.com/delivery_reports/Copper_Stocks.xls",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-vaultreport-lme-copper-2026-12-23",
+      "tier": "B",
+      "source_type": "media_relay_daily_snapshot",
+      "organization": "The Vault Report（转述 LME 报告）",
+      "title": "LME Copper Warehouse Inventory 2026-12-23",
+      "publication_date": "2026-12-23",
+      "verification_date": "2026-12-24",
+      "url": "https://thevaultreport.com/charts/lme/copper",
+      "locator": "HTML meta description / latest snapshot：total warehouse stocks 349800 metric tonnes；30 日变化 5.7%",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-meiyuanhuanliu-comex-copper-2026-12-22",
+      "tier": "B",
+      "source_type": "secondary_warehouse_report_republication",
+      "organization": "美元环流（转录 CME Copper Stocks 报告）",
+      "title": "COMEX 铜仓库库存 2026-12-22",
+      "publication_date": "2026-12-22",
+      "verification_date": "2026-12-24",
+      "url": "https://www.meiyuanhuanliu.com/copper_stocks/",
+      "locator": "HTML 2026-12-22 行；registered 458867、eligible 350733、total 809600 short tons。官方报告入口：https://www.cmegroup.com/delivery_reports/Copper_Stocks.xls",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-daily-warrant-2026-12-24",
+      "tier": "A",
+      "source_type": "official_daily_warehouse_warrant_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所仓单日报 2026-12-24",
+      "publication_date": "2026-12-24",
+      "verification_date": "2026-12-24",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261224/ZH/all.html",
+      "locator": "HTML 铜 / 总计：期货（已制成仓单）8519 吨，较上一报告 -729 吨",
       "short_excerpt": null
     }
   ]
