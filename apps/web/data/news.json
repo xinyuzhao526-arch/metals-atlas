@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24",
-  "last_checked_at": "2026-12-24T16:29:44.223Z",
+  "updated_at": "2026-12-25",
+  "last_checked_at": "2026-12-25T07:39:48.723Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -151,6 +151,7 @@
     "https://www.northernminer.com/news/chile-copper-output-nears-23-year-low/1003897900",
     "https://www.northernminer.com/news/chile-restores-permit-for-3-5b-collahuasi-expansion/1003898633",
     "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436",
+    "https://www.northernminer.com/news/chinas-huayou-eyes-322m-andrada-takeover/1003903892",
     "https://www.northernminer.com/news/cleantech-lithium-expands-foothold-in-argentina/1003895600",
     "https://www.northernminer.com/news/codelco-copper-mine-blockade-adds-to-supply-concerns/1003896154",
     "https://www.northernminer.com/news/codelco-faces-dust-charges-at-chilean-mine/1003898058",
@@ -238,6 +239,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-24T16:29:44.223Z"
+    },
+    {
+      "id": "news-ni-eb17259b717bd44f",
+      "metal_id": "metal-ni",
+      "title": "China’s Huayou eyes $322M Andrada takeover",
+      "organization": "northernminer",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "并购/股权",
+      "material_url": "https://www.northernminer.com/news/chinas-huayou-eyes-322m-andrada-takeover/1003903892",
+      "source_listing_url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
+      "publication_date": "2026-12-24",
+      "source_publication_date": "2026-12-24",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-25",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-25T07:39:48.723Z"
     },
     {
       "id": "news-cu-7ff2f1b7e878730b",
