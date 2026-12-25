@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "items": [
     {
       "id": "inventory-shfe-weekly-2026-09-18",
@@ -6250,6 +6250,44 @@
       "change_pct": -7.88,
       "change_period": "previous_report",
       "notes": "上期所官方仓单日报铜“期货”总计；较上一报告 -729 吨。不等同于库存周报。",
+      "license_status": "official_public_report",
+      "missing_reason": null
+    },
+    {
+      "id": "inventory-shfe-warehouse-warrants-2026-12-25",
+      "exchange": "SHFE",
+      "inventory_type": "warehouse_warrants",
+      "value": 8519,
+      "original_unit": "metric_tonnes",
+      "normalized_value": 8519,
+      "normalized_unit": "metric_tonnes",
+      "data_date": "2026-12-25",
+      "published_at": "2026-12-25",
+      "source_id": "src-shfe-daily-warrant-2026-12-25",
+      "source_tier": "A",
+      "frequency": "daily",
+      "change_pct": 0,
+      "change_period": "previous_report",
+      "notes": "上期所官方仓单日报铜“期货”总计；较上一报告 +0 吨。不等同于库存周报。",
+      "license_status": "official_public_report",
+      "missing_reason": null
+    },
+    {
+      "id": "inventory-shfe-weekly-2026-12-25",
+      "exchange": "SHFE",
+      "inventory_type": "weekly_inventory",
+      "value": 19493,
+      "original_unit": "metric_tonnes",
+      "normalized_value": 19493,
+      "normalized_unit": "metric_tonnes",
+      "data_date": "2026-12-25",
+      "published_at": "2026-12-25",
+      "source_id": "src-shfe-weekly-inventory-2026-12-25",
+      "source_tier": "A",
+      "frequency": "weekly",
+      "change_pct": -50.66,
+      "change_period": "week_over_week",
+      "notes": "上期所官方库存周报铜总库存；上周 39506 吨、本周 19493 吨。不等同于仓单日报。",
       "license_status": "official_public_report",
       "missing_reason": null
     }

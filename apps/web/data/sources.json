@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "items": [
     {
       "id": "src-mmg-q2-2026",
@@ -2760,6 +2760,30 @@
       "verification_date": "2026-12-24",
       "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261224/ZH/all.html",
       "locator": "HTML 铜 / 总计：期货（已制成仓单）8519 吨，较上一报告 -729 吨",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-daily-warrant-2026-12-25",
+      "tier": "A",
+      "source_type": "official_daily_warehouse_warrant_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所仓单日报 2026-12-25",
+      "publication_date": "2026-12-25",
+      "verification_date": "2026-12-25",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261225/ZH/all.html",
+      "locator": "HTML 铜 / 总计：期货（已制成仓单）8519 吨，较上一报告 +0 吨",
+      "short_excerpt": null
+    },
+    {
+      "id": "src-shfe-weekly-inventory-2026-12-25",
+      "tier": "A",
+      "source_type": "official_weekly_inventory_report",
+      "organization": "上海期货交易所",
+      "title": "上海期货交易所库存周报 2026-12-25",
+      "publication_date": "2026-12-25",
+      "verification_date": "2026-12-25",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261225/ZH/all.html",
+      "locator": "HTML 铜 / 总计：上周库存 39506 吨，本周库存 19493 吨；本周期货仓单 8519 吨",
       "short_excerpt": null
     }
   ]
