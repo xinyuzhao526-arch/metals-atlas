@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "items": [
     {
       "id": "inventory-shfe-weekly-2026-09-18",
@@ -6288,6 +6288,44 @@
       "change_pct": -50.66,
       "change_period": "week_over_week",
       "notes": "上期所官方库存周报铜总库存；上周 39506 吨、本周 19493 吨。不等同于仓单日报。",
+      "license_status": "official_public_report",
+      "missing_reason": null
+    },
+    {
+      "id": "inventory-lme-total-2026-12-24",
+      "exchange": "LME",
+      "inventory_type": "total",
+      "value": 351200,
+      "original_unit": "metric_tonnes",
+      "normalized_value": 351200,
+      "normalized_unit": "metric_tonnes",
+      "data_date": "2026-12-24",
+      "published_at": "2026-12-24",
+      "source_id": "src-vaultreport-lme-copper-2026-12-24",
+      "source_tier": "B",
+      "frequency": "daily",
+      "change_pct": 4,
+      "change_period": "30_day",
+      "notes": "公开页面对 LME 官方仓库报告的当日总库存转述；逐日保存实际观察快照，不批量复制受限历史，不推算缺失日期。",
+      "license_status": "media_relay_observed_daily_snapshot",
+      "missing_reason": null
+    },
+    {
+      "id": "inventory-shfe-warehouse-warrants-2026-12-28",
+      "exchange": "SHFE",
+      "inventory_type": "warehouse_warrants",
+      "value": 7489,
+      "original_unit": "metric_tonnes",
+      "normalized_value": 7489,
+      "normalized_unit": "metric_tonnes",
+      "data_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "source_id": "src-shfe-daily-warrant-2026-12-28",
+      "source_tier": "A",
+      "frequency": "daily",
+      "change_pct": -12.09,
+      "change_period": "previous_report",
+      "notes": "上期所官方仓单日报铜“期货”总计；较上一报告 -1030 吨。不等同于库存周报。",
       "license_status": "official_public_report",
       "missing_reason": null
     }
