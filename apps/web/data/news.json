@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "updated_at": "2026-12-30",
-  "last_checked_at": "2026-12-30T07:54:33.627Z",
+  "last_checked_at": "2026-12-30T16:59:43.815Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -67,6 +67,7 @@
     "https://www.mineralresources.com.au/news/company-updates/q4-fy26-quarterly-activity-report",
     "https://www.mining-technology.com/analysis/iron-ore-bucks-hormuz-disruption-as-supply-disputes-shift-to-china",
     "https://www.mining-technology.com/analysis/roy-hill-enters-second-decade-of-running-pilbara-ore-mine-from-perth",
+    "https://www.mining-technology.com/news/acg-metals-zinc-offtake-mercuria",
     "https://www.mining-technology.com/news/albemarle-abandons-kemerton-restart-lithium-prices",
     "https://www.mining-technology.com/news/anglo-american-halts-operations-los-bronces-10-days",
     "https://www.mining-technology.com/news/arrow-to-acquire-pannawonica-iron-ore",
@@ -162,6 +163,8 @@
     "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551",
     "https://www.northernminer.com/news/copper-hungry-us-buyers-circle-ivanhoe-electric-mine/1003895861",
     "https://www.northernminer.com/news/copper-price-gains-as-chile-strike-threatens-output/1003895558",
+    "https://www.northernminer.com/news/core-lithium-eyes-12-year-finniss-underground-mine/1003903938",
+    "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933",
     "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718",
     "https://www.northernminer.com/news/ero-copper-halts-brazil-mine-after-water-overflows/1003898359",
     "https://www.northernminer.com/news/eu-fast-tracks-kghms-3-46b-polish-copper-projects/1003895652",
@@ -196,6 +199,94 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-zn-b488b0c8d9e20e56",
+      "metal_id": "metal-zn",
+      "title": "ACG Metals agrees zinc offtake deal with Mercuria",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "长协包销",
+      "material_url": "https://www.mining-technology.com/news/acg-metals-zinc-offtake-mercuria",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-30",
+      "source_publication_date": "2026-12-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-30",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-30T16:59:43.815Z"
+    },
+    {
+      "id": "news-ni-df620d5ef11c6489",
+      "metal_id": "metal-ni",
+      "title": "EDM jumps 80% after Nova Scotia zinc mine permit",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-30",
+      "source_publication_date": "2026-12-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-30",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-30T16:59:43.815Z"
+    },
+    {
+      "id": "news-zn-df620d5ef11c6489",
+      "metal_id": "metal-zn",
+      "title": "EDM jumps 80% after Nova Scotia zinc mine permit",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-30",
+      "source_publication_date": "2026-12-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-30",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-30T16:59:43.815Z"
+    },
+    {
+      "id": "news-li-5f79da2c52f4ed7d",
+      "metal_id": "metal-li",
+      "title": "Core Lithium eyes 12-year Finniss underground mine",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/core-lithium-eyes-12-year-finniss-underground-mine/1003903938",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-30",
+      "source_publication_date": "2026-12-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-30",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-30T16:59:43.815Z"
+    },
     {
       "id": "news-cu-d63ba3f40dd8cbd4",
       "metal_id": "metal-cu",
