@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-25",
-  "last_checked_at": "2026-12-25T07:39:48.723Z",
+  "updated_at": "2026-12-30",
+  "last_checked_at": "2026-12-30T07:54:33.627Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -107,6 +107,7 @@
     "https://www.mining-technology.com/news/talisman-acquires-licences-tirzzit-project",
     "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco",
     "https://www.mining-technology.com/news/trafigura-energyx-10-year-lithium-contract",
+    "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations",
     "https://www.mining.com/acg-closes-220-million-acquisition-of-blue-moon-norway",
     "https://www.mining.com/albemarle-pulls-plug-on-kemerton-lithium-refinery-restart",
     "https://www.mining.com/antofagasta-nears-start-up-at-4-4-billion-centinela-expansion",
@@ -166,7 +167,6 @@
     "https://www.northernminer.com/news/eu-fast-tracks-kghms-3-46b-polish-copper-projects/1003895652",
     "https://www.northernminer.com/news/freeport-approves-4-5b-bagdad-copper-expansion/1003897395",
     "https://www.northernminer.com/news/freeport-strikes-110m-deal-for-bc-copper-stake/1003897770",
-    "https://www.northernminer.com/news/glencore-sets-oct-14-for-australian-market-debut/1003895111",
     "https://www.northernminer.com/news/levack-restart-puts-magna-on-two-mine-path/1003895592",
     "https://www.northernminer.com/news/moon-river-lifts-davidson-value-to-1-2b-tungsten-output-jumps/1003896021",
     "https://www.northernminer.com/news/newmont-prices-red-chris-expansion-at-up-to-4-8b/1003896004",
@@ -196,6 +196,28 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-d63ba3f40dd8cbd4",
+      "metal_id": "metal-cu",
+      "title": "Virtus obtains $475m facility to restart Chemaf’s Congo operations",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "供给扰动",
+      "material_url": "https://www.mining-technology.com/news/virtus-475m-facility-restart-chemafs-congo-operations",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-29",
+      "source_publication_date": "2026-12-29",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-30",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-30T07:54:33.627Z"
+    },
     {
       "id": "news-cu-39bdd927b61256ef",
       "metal_id": "metal-cu",
@@ -4067,20 +4089,6 @@
       "source_level": "media",
       "event_tag": "并购/股权",
       "material_url": "https://www.mining-technology.com/news/blue-moon-to-acquire-turner-deposit",
-      "publication_date": "2026-09-24",
-      "effective_date": "2026-09-24",
-      "verification_date": "2026-10-08",
-      "discovered_at": "2026-10-08T06:57:07.476Z"
-    },
-    {
-      "id": "news-cu-a479849f9da03932",
-      "metal_id": "metal-cu",
-      "title": "Glencore sets Oct. 14 for Australian market debut",
-      "organization": "northernminer",
-      "source_type": "public_industry_media",
-      "source_level": "media",
-      "event_tag": "扩产",
-      "material_url": "https://www.northernminer.com/news/glencore-sets-oct-14-for-australian-market-debut/1003895111",
       "publication_date": "2026-09-24",
       "effective_date": "2026-09-24",
       "verification_date": "2026-10-08",
