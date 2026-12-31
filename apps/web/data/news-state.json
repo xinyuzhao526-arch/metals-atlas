@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_checked_at": "2026-12-31T07:57:16.972Z",
+  "last_checked_at": "2026-12-31T17:11:51.918Z",
   "processed_keys": [
     "al:https://im-mining.com/2026/10/23/rio-tinto-to-boost-weipa-operations-with-kangwinan-bauxite-project-development",
     "al:https://www.hydro.com/en/global/media/news/2026/alunorte-ramps-up-alumina-production",
@@ -14,6 +14,7 @@
     "al:https://www.investegate.co.uk/announcement/rns/rio-tinto--rio/third-quarter-production-results/9821323",
     "al:https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/quarterly-report-june-2026-/9675778",
     "al:https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/quarterly-report-september-2026-/9828255",
+    "al:https://www.mining-technology.com/news/ega-restores-al-taweelah-full-production",
     "al:https://www.mining-technology.com/news/kavango-completes-commissioning-hillside-plant",
     "al:https://www.mining-technology.com/news/rio-tinto-to-restart-tiwai-point-line-4",
     "al:https://www.mining.com/rio-tinto-hindalco-tie-up-for-indian-aluminum-smelter-expansion",
@@ -248,30 +249,11 @@
     "zn:https://www.northernminer.com/news/capstone-sells-mexican-mine-to-luca-for-up-to-385m/1003894997",
     "zn:https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933",
     "zn:https://www.northernminer.com/news/nyrstar-halts-dutch-zinc-smelter-over-energy-costs/1003898353",
+    "zn:https://www.northernminer.com/news/teck-taps-turkish-mine-for-germanium-supply/1003903949",
     "zn:https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-second-quarter-results-for-2026",
     "zn:https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "pending": [
-    {
-      "title": "Notification of publication BHP 2026 Annual Report",
-      "url": "https://www.investegate.co.uk/announcement/rns/bhp-group-limited-npv-di---bhp/notification-of-publication-bhp-2026-annual-report/9726107",
-      "metal": "cu",
-      "date": "2026-08-18",
-      "needs_body_metals": true,
-      "organization": "BHP",
-      "source_type": "company_regulatory_announcement",
-      "source_url": "https://www.investegate.co.uk/company/BHP",
-      "from_feed": false,
-      "metals": [
-        "cu",
-        "ni",
-        "fe"
-      ],
-      "attempts": 60,
-      "last_attempt_at": "2026-12-31T07:57:16.972Z",
-      "last_error": "Group report metal coverage could not be confirmed from the article",
-      "next_retry_at": "2027-01-01T07:57:16.972Z"
-    },
     {
       "title": "2026 Annual Report",
       "url": "https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/2026-annual-report/9742140",
@@ -287,6 +269,26 @@
         "cu",
         "zn",
         "pb"
+      ],
+      "attempts": 60,
+      "last_attempt_at": "2026-12-31T07:57:16.972Z",
+      "last_error": "Group report metal coverage could not be confirmed from the article",
+      "next_retry_at": "2027-01-01T07:57:16.972Z"
+    },
+    {
+      "title": "Notification of publication BHP 2026 Annual Report",
+      "url": "https://www.investegate.co.uk/announcement/rns/bhp-group-limited-npv-di---bhp/notification-of-publication-bhp-2026-annual-report/9726107",
+      "metal": "cu",
+      "date": "2026-08-18",
+      "needs_body_metals": true,
+      "organization": "BHP",
+      "source_type": "company_regulatory_announcement",
+      "source_url": "https://www.investegate.co.uk/company/BHP",
+      "from_feed": false,
+      "metals": [
+        "cu",
+        "ni",
+        "fe"
       ],
       "attempts": 60,
       "last_attempt_at": "2026-12-31T07:57:16.972Z",
@@ -994,7 +996,7 @@
       "url": "https://www.pls.com/invest/asx-announcements",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1015,8 +1017,8 @@
       "url": "https://www.igo.com.au/site/investor-center/ASX-Announcements",
       "status": "ok",
       "candidate_count": 6,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.igo.com.au/site/investor-center/ASX-Announcements",
@@ -1030,8 +1032,8 @@
       "url": "https://www.mineralresources.com.au/news/",
       "status": "ok",
       "candidate_count": 8,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.mineralresources.com.au/news/",
@@ -1045,8 +1047,8 @@
       "url": "https://www.investegate.co.uk/company/RIO",
       "status": "ok",
       "candidate_count": 12,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/RIO",
@@ -1060,8 +1062,8 @@
       "url": "https://vale.com/en/vale-now",
       "status": "ok",
       "candidate_count": 10,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://vale.com/en/vale-now",
@@ -1075,8 +1077,8 @@
       "url": "https://www.investegate.co.uk/company/GLEN",
       "status": "ok",
       "candidate_count": 16,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/GLEN",
@@ -1090,8 +1092,8 @@
       "url": "https://www.eramet.com/en/news/",
       "status": "ok",
       "candidate_count": 5,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.eramet.com/en/news/",
@@ -1105,8 +1107,8 @@
       "url": "https://www.investegate.co.uk/company/BHP",
       "status": "ok",
       "candidate_count": 21,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/BHP",
@@ -1120,8 +1122,8 @@
       "url": "https://www.hydro.com/en/global/media/news/",
       "status": "ok",
       "candidate_count": 2,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.hydro.com/en/global/media/news/",
@@ -1135,8 +1137,8 @@
       "url": "https://www.investegate.co.uk/company/S32",
       "status": "ok",
       "candidate_count": 4,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/S32",
@@ -1150,8 +1152,8 @@
       "url": "https://www.ivanhoemines.com/",
       "status": "ok",
       "candidate_count": 2,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.ivanhoemines.com/feed/",
@@ -1169,7 +1171,7 @@
       "url": "https://investors.fcx.com/investors/news-releases/",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1185,8 +1187,8 @@
       "url": "https://www.antofagasta.co.uk/investors/news/",
       "status": "ok",
       "candidate_count": 32,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.antofagasta.co.uk/investors/news/",
@@ -1200,8 +1202,8 @@
       "url": "https://www.mmg.com/investors/news-centre/",
       "status": "ok",
       "candidate_count": 7,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.mmg.com/investors/news-centre/",
@@ -1215,8 +1217,8 @@
       "url": "https://www.alphaminresources.com/feed/",
       "status": "ok",
       "candidate_count": 4,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.alphaminresources.com/feed/",
@@ -1230,8 +1232,8 @@
       "url": "https://www.investegate.co.uk/company/ATM",
       "status": "ok",
       "candidate_count": 2,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.investegate.co.uk/company/ATM",
@@ -1245,8 +1247,8 @@
       "url": "https://www.metalsx.com.au/asx-announcements/",
       "status": "ok",
       "candidate_count": 73,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.metalsx.com.au/asx-announcements/",
@@ -1260,7 +1262,7 @@
       "url": "https://www.angloamerican.com/media/press-releases",
       "status": "empty",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": "2026-12-20T15:15:02.793Z",
       "attempts": [
         {
@@ -1275,8 +1277,8 @@
       "url": "https://www.angloamericankumba.com/media/press-releases",
       "status": "ok",
       "candidate_count": 3,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.angloamericankumba.com/media/press-releases",
@@ -1290,7 +1292,7 @@
       "url": "https://investors.fortescue.com/en/",
       "status": "empty",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1305,8 +1307,8 @@
       "url": "https://www.teck.com/news/news-releases/",
       "status": "ok",
       "candidate_count": 20,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.teck.com/news/news-releases/",
@@ -1319,9 +1321,9 @@
       "organization": "Mining Technology",
       "url": "https://www.mining-technology.com/feed/",
       "status": "ok",
-      "candidate_count": 3,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "candidate_count": 4,
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.mining-technology.com/feed/",
@@ -1334,9 +1336,9 @@
       "organization": "The Northern Miner",
       "url": "https://www.northernminer.com/feed/",
       "status": "ok",
-      "candidate_count": 4,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "candidate_count": 5,
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.northernminer.com/feed/",
@@ -1350,7 +1352,7 @@
       "url": "https://im-mining.com/feed/",
       "status": "empty",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": "2026-12-21T18:56:54.778Z",
       "attempts": [
         {
@@ -1365,8 +1367,8 @@
       "url": "https://www.internationaltin.org/feed/",
       "status": "ok",
       "candidate_count": 1,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z",
       "attempts": [
         {
           "url": "https://www.internationaltin.org/feed/",
@@ -1380,7 +1382,7 @@
       "url": "https://www.australianmining.com.au/feed/",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1396,7 +1398,7 @@
       "url": "https://www.mining.com/feed/",
       "status": "error",
       "candidate_count": 0,
-      "checked_at": "2026-12-31T07:57:16.972Z",
+      "checked_at": "2026-12-31T17:11:51.918Z",
       "last_success_at": null,
       "attempts": [
         {
@@ -1412,24 +1414,24 @@
       "url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
       "status": "ok",
       "candidate_count": 108,
-      "checked_at": "2026-12-31T07:57:16.972Z",
-      "last_success_at": "2026-12-31T07:57:16.972Z"
+      "checked_at": "2026-12-31T17:11:51.918Z",
+      "last_success_at": "2026-12-31T17:11:51.918Z"
     }
   ],
   "last_run": {
     "added": 2,
-    "retained": 227,
-    "detail_fetches": 56,
-    "article_errors": 42,
+    "retained": 229,
+    "detail_fetches": 14,
+    "article_errors": 0,
     "deferred": 0,
     "by_metal": {
       "cu": 100,
       "li": 35,
       "ni": 21,
-      "al": 16,
+      "al": 17,
       "sn": 9,
       "fe": 22,
-      "zn": 15,
+      "zn": 16,
       "pb": 9
     }
   }

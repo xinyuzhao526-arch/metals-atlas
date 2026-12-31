@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "updated_at": "2026-12-31",
-  "last_checked_at": "2026-12-31T07:57:16.972Z",
+  "last_checked_at": "2026-12-31T17:11:51.918Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -83,6 +83,7 @@
     "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project",
     "https://www.mining-technology.com/news/cotec-bmr-punitaqui-copper-production",
     "https://www.mining-technology.com/news/cotec-copper-intelligence-agreement-drc-tailings",
+    "https://www.mining-technology.com/news/ega-restores-al-taweelah-full-production",
     "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria",
     "https://www.mining-technology.com/news/elevra-supply-spodumene-lg-energy",
     "https://www.mining-technology.com/news/empower-lithium-offtake-deal-glencore",
@@ -183,6 +184,7 @@
     "https://www.northernminer.com/news/st-barbara-readies-touquoy-gold-restart-in-nova-scotia-amid-review-dispute/1003897330",
     "https://www.northernminer.com/news/strike-curbs-output-at-canadas-largest-copper-mine/1003896047",
     "https://www.northernminer.com/news/summit-video-kodiak-tests-how-much-bigger-mpd-resource-can-get/1003895947",
+    "https://www.northernminer.com/news/teck-taps-turkish-mine-for-germanium-supply/1003903949",
     "https://www.northernminer.com/news/troilus-lines-up-455m-fleet-for-gold-copper-mine/1003898600",
     "https://www.northernminer.com/news/uk-scientists-turn-to-biology-in-search-for-cleaner-lithium/1003895598",
     "https://www.northernminer.com/news/us-copper-booked-for-china-as-tariff-bet-unwinds/1003898084",
@@ -220,6 +222,50 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-31T07:57:16.972Z"
+    },
+    {
+      "id": "news-al-1ed7e850467e01ac",
+      "metal_id": "metal-al",
+      "title": "EGA restores Al Taweelah to full production ahead of schedule",
+      "organization": "Mining Technology",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "产量与指引",
+      "material_url": "https://www.mining-technology.com/news/ega-restores-al-taweelah-full-production",
+      "source_listing_url": "https://www.mining-technology.com/feed/",
+      "publication_date": "2026-12-31",
+      "source_publication_date": "2026-12-31",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-31",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-31T17:11:51.918Z"
+    },
+    {
+      "id": "news-zn-37339a98876ad486",
+      "metal_id": "metal-zn",
+      "title": "Teck taps Turkish mine for germanium supply",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/teck-taps-turkish-mine-for-germanium-supply/1003903949",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-31",
+      "source_publication_date": "2026-12-31",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-31",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-31T17:11:51.918Z"
     },
     {
       "id": "news-zn-b488b0c8d9e20e56",
