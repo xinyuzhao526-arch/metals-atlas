@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30",
-  "last_checked_at": "2026-12-30T16:59:43.815Z",
+  "updated_at": "2026-12-31",
+  "last_checked_at": "2026-12-31T07:57:16.972Z",
   "seen_urls": [
     "https://im-mining.com/2026/10/06/atlantic-nickel-record-production-as-underground-transition-advances",
     "https://im-mining.com/2026/10/07/bhp-agrees-to-sell-kambalda-nickel-concentrator-to-gold-fields",
@@ -75,7 +75,6 @@
     "https://www.mining-technology.com/news/bhp-decline-q1-fy27-copper",
     "https://www.mining-technology.com/news/bhp-kambalda-nickel-gold-fields",
     "https://www.mining-technology.com/news/bhp-suspends-activities-escondida-mine",
-    "https://www.mining-technology.com/news/blue-moon-to-acquire-turner-deposit",
     "https://www.mining-technology.com/news/bridge-green-hartree-eight-year-lithium-agreement",
     "https://www.mining-technology.com/news/centaurus-jaguar-offtake-deals-glencore-cngr",
     "https://www.mining-technology.com/news/codelco-partially-halts-el-teniente-mine",
@@ -122,6 +121,7 @@
     "https://www.mining.com/copper-price-craters-as-ai-tariff-trades-unwind-and-asia-copper-week-hears-of-recessionary-like-demand",
     "https://www.mining.com/copper-price-falls-for-third-day-as-us-inflation-shock-easing-chile-strike-risk-spur-selloff",
     "https://www.mining.com/copper-price-forecasts-lifted-for-2026-but-tariff-collapse-still-on-the-table",
+    "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal",
     "https://www.mining.com/energyx-inks-10-year-2b-lithium-offtake-deal-with-trafigura",
     "https://www.mining.com/eu-puts-kghms-2-4b-copper-projects-on-fast-track",
     "https://www.mining.com/evermetal-acquires-uk-critical-metals-recycler-advanced-alloys",
@@ -199,6 +199,28 @@
     "https://www.teck.com/news/news-releases/2026/teck-reports-unaudited-third-quarter-results-for-2026"
   ],
   "items": [
+    {
+      "id": "news-cu-bbf7a0c0ea2a795a",
+      "metal_id": "metal-cu",
+      "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+      "organization": "mining.com",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策/监管",
+      "material_url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal",
+      "source_listing_url": "https://xinyuzhao526-arch.github.io/PaiPaiMetals/data/events.json",
+      "publication_date": "2026-12-31",
+      "source_publication_date": "2026-12-31",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-31",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-31T07:57:16.972Z"
+    },
     {
       "id": "news-zn-b488b0c8d9e20e56",
       "metal_id": "metal-zn",
@@ -286,6 +308,28 @@
       "verification_method": "automated_metadata_check",
       "review_status": "pending",
       "discovered_at": "2026-12-30T16:59:43.815Z"
+    },
+    {
+      "id": "news-pb-df620d5ef11c6489",
+      "metal_id": "metal-pb",
+      "title": "EDM jumps 80% after Nova Scotia zinc mine permit",
+      "organization": "The Northern Miner",
+      "source_type": "public_industry_media",
+      "source_level": "media",
+      "event_tag": "政策与供给",
+      "material_url": "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933",
+      "source_listing_url": "https://www.northernminer.com/feed/",
+      "publication_date": "2026-12-30",
+      "source_publication_date": "2026-12-30",
+      "effective_date": null,
+      "effective_date_missing_reason": {
+        "code": "event_date_not_extracted",
+        "detail": "新闻发布日期不代表事件生效日；原文事件时间尚待人工核读。"
+      },
+      "verification_date": "2026-12-31",
+      "verification_method": "automated_metadata_check",
+      "review_status": "pending",
+      "discovered_at": "2026-12-31T07:57:16.972Z"
     },
     {
       "id": "news-cu-d63ba3f40dd8cbd4",
@@ -4166,20 +4210,6 @@
       "source_level": "media",
       "event_tag": "供给扰动",
       "material_url": "https://www.mining-technology.com/news/bhp-suspends-activities-escondida-mine",
-      "publication_date": "2026-09-24",
-      "effective_date": "2026-09-24",
-      "verification_date": "2026-10-08",
-      "discovered_at": "2026-10-08T06:57:07.476Z"
-    },
-    {
-      "id": "news-cu-605a09a8ce7a2ae8",
-      "metal_id": "metal-cu",
-      "title": "Blue Moon Metals to acquire Turner deposit from Gold Coast Mining",
-      "organization": "mining-technology",
-      "source_type": "public_industry_media",
-      "source_level": "media",
-      "event_tag": "并购/股权",
-      "material_url": "https://www.mining-technology.com/news/blue-moon-to-acquire-turner-deposit",
       "publication_date": "2026-09-24",
       "effective_date": "2026-09-24",
       "verification_date": "2026-10-08",
