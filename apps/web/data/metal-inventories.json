@@ -22641,9 +22641,9 @@
   "status": [
     {
       "id": "GFEX",
-      "ok": true,
-      "checked_at": "2026-12-30",
-      "detail": "公开报告读取成功"
+      "ok": false,
+      "checked_at": "2027-01-02",
+      "detail": "HTTP 522"
     },
     {
       "id": "LME-al",
